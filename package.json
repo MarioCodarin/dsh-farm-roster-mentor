@@ -36,9 +36,9 @@
     "pack": "mentor",
     "agents": [
       "re-mentor"
+    ],
+    "requires": [
+      "dsh-deepseek-farm"
     ]
-  },
-  "peerDependencies": {
-    "dsh-deepseek-farm": ">=0.2.0"
   }
 }

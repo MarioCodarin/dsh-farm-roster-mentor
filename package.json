@@ -1,0 +1,41 @@
+{
+  "name": "dsh-farm-roster-mentor",
+  "version": "0.1.0",
+  "description": "Italian RE mentor preset",
+  "type": "module",
+  "private": true,
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/MarioCodarin/dsh-farm-roster-mentor.git"
+  },
+  "files": [
+    "patches",
+    "README.md",
+    "LICENSE",
+    "scripts"
+  ],
+  "scripts": {
+    "test": "node scripts/verify.mjs"
+  },
+  "devDependencies": {
+    "yaml": "^2.8.0"
+  },
+  "engines": {
+    "dsh": ">=0.2.0 <0.3.0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": [
+        "patches/roster.yml"
+      ]
+    }
+  },
+  "farmPlugin": {
+    "kind": "roster",
+    "generated": true,
+    "pack": "mentor",
+    "agents": [
+      "re-mentor"
+    ]
+  }
+}

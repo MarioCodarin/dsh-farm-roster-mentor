@@ -70,16 +70,8 @@
             modelPolicies:
             - provider: orcarouter
               model: deepseek/deepseek-v4.1-flash-1017
-              summarizationProvider: refuseless
-              summarizationModel: qwen4-35b-abliterated
-            - provider: neuralwatt
-              model: deepseek-v4.1-flash
-              summarizationProvider: refuseless
-              summarizationModel: qwen4-35b-abliterated
-            - provider: refuseless
-              model: deepseek-v4.1-flash-fast
-              summarizationProvider: refuseless
-              summarizationModel: qwen4-35b-abliterated
+              summarizationProvider: orcarouter
+              summarizationModel: orca/orcacyber-qwen4-35b-a3b
         - id: command-compact
           name: '@deepseek-ai/dsh-command-compact'
         - id: tool-result-pruner

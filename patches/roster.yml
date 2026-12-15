@@ -21,7 +21,7 @@
             keep technical identifiers exact.
 
 
-            Preferred model for this role: orcarouter/deepseek/deepseek-v4.1-flash-1017. Capability: tutoring. No live farm traffic is authorized by this profile. Stop at the experiment approval boundary.'
+            Preferred model for this role: orcarouter/deepseek/deepseek-v4.1-flash-1214. Capability: tutoring. No live farm traffic is authorized by this profile. Stop at the experiment approval boundary.'
       - id: agent-instructions
         name: '@deepseek-ai/dsh-agent-instructions'
         config:
@@ -69,7 +69,7 @@
           config:
             modelPolicies:
             - provider: orcarouter
-              model: deepseek/deepseek-v4.1-flash-1017
+              model: deepseek/deepseek-v4.1-flash-1214
               summarizationProvider: orcarouter
               summarizationModel: orca/orcacyber-qwen4-35b-a3b
         - id: command-compact
